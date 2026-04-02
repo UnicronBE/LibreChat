@@ -32,3 +32,5 @@ export * from './group';
 export * from './web';
 /* MCP Servers */
 export * from './mcp';
+/* Skills */
+export * from './skill';

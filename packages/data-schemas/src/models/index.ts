@@ -27,6 +27,8 @@ import { createAccessRoleModel } from './accessRole';
 import { createAclEntryModel } from './aclEntry';
 import { createSystemGrantModel } from './systemGrant';
 import { createGroupModel } from './group';
+import { createSkillModel } from './skill';
+import { createSkillFolderModel } from './skillFolder';
 
 /**
  * Creates all database models for all collections
@@ -62,5 +64,7 @@ export function createModels(mongoose: typeof import('mongoose')) {
     AclEntry: createAclEntryModel(mongoose),
     SystemGrant: createSystemGrantModel(mongoose),
     Group: createGroupModel(mongoose),
+    Skill: createSkillModel(mongoose),
+    SkillFolder: createSkillFolderModel(mongoose),
   };
 }
