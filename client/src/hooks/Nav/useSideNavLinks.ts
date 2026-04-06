@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import { Blocks, MCPIcon, AttachmentIcon } from '@librechat/client';
 import {
   Bot,
-  Wand2,
+  ScrollText,
   Bookmark,
   NotebookPen,
   BrainCircuit,
@@ -102,7 +102,7 @@ export default function useSideNavLinks({
       links.push({
         title: 'com_ui_skills',
         label: '',
-        icon: Wand2,
+        icon: ScrollText,
         id: 'skills',
         Component: SkillsAccordion,
       });
