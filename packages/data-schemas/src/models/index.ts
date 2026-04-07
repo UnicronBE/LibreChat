@@ -28,7 +28,6 @@ import { createAclEntryModel } from './aclEntry';
 import { createSystemGrantModel } from './systemGrant';
 import { createGroupModel } from './group';
 import { createSkillModel } from './skill';
-import { createSkillFolderModel } from './skillFolder';
 import { createSkillNodeModel } from './skillNode';
 
 /**
@@ -66,7 +65,6 @@ export function createModels(mongoose: typeof import('mongoose')) {
     SystemGrant: createSystemGrantModel(mongoose),
     Group: createGroupModel(mongoose),
     Skill: createSkillModel(mongoose),
-    SkillFolder: createSkillFolderModel(mongoose),
     SkillNode: createSkillNodeModel(mongoose),
   };
 }

@@ -26,5 +26,4 @@ export { default as memorySchema } from './memory';
 export { default as groupSchema } from './group';
 export { default as systemGrantSchema } from './systemGrant';
 export { default as skillSchema } from './skill';
-export { default as skillFolderSchema } from './skillFolder';
 export { default as skillNodeSchema } from './skillNode';
