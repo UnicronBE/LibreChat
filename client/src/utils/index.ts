@@ -27,6 +27,7 @@ export * from './promptGroups';
 export * from './previewCache';
 export * from './email';
 export * from './share';
+export * from './favoritesError';
 export * from './timestamps';
 export { default as cn } from './cn';
 export { default as logger } from './logger';
